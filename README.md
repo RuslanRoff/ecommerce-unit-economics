@@ -3,23 +3,24 @@
 Анализ юнит-экономики интернет-магазина и эффективности маркетинговых каналов привлечения клиентов.
 
 **[Открыть аналитический проект в Google Sheets]([https://docs.google.com/spreadsheets/d/1vA6Z16q10IZR3cQDRAC2KjB-PP33RXQ6KpJes1Ec1Bc/edit](https://docs.google.com/spreadsheets/d/1vA6Z16q10IZR3cQDRAC2KjB-PP33RXQ6KpJes1Ec1Bc/edit?usp=sharing))**
+
 ## Визуализация результатов
 
 ### Когортный анализ и Retention
 
-![Retention](./retention.png)
+![Retention](./E_com%201.jpg)
 
 ### Юнит-экономика по когортам
 
-![Cohort Metrics](./cohort_metrics.png)
+![Cohort Metrics](./E_com%202.jpg)
 
 ### ROI и ROMI по каналам и регионам
 
-![ROI and ROMI](./roi_romi.png)
+![ROI and ROMI](./E_com%204.jpg)
 
 ### Итоговые показатели юнит-экономики
 
-![Unit Economics](./unit_economics.png)
+![Unit Economics](./E_com%205.jpg)
 
 
 ## О проекте
