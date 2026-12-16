@@ -1,3 +1,5 @@
+![E-commerce Unit Economics — portfolio cover](./assets/cover.svg)
+
 <div align="center">
 
 <sub>MARKETING ANALYTICS · 03 · RUSLAN RAZUDALOV</sub>
