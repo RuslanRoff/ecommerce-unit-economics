@@ -1,27 +1,20 @@
+<div align="center">
+
+<sub>MARKETING ANALYTICS · 03 · RUSLAN RAZUDALOV</sub>
+
 # E-commerce Unit Economics
 
 Анализ юнит-экономики интернет-магазина и эффективности маркетинговых каналов привлечения клиентов.
 
-**[Открыть аналитический проект в Google Sheets]([https://docs.google.com/spreadsheets/d/1vA6Z16q10IZR3cQDRAC2KjB-PP33RXQ6KpJes1Ec1Bc/edit](https://docs.google.com/spreadsheets/d/1vA6Z16q10IZR3cQDRAC2KjB-PP33RXQ6KpJes1Ec1Bc/edit?usp=sharing))**
+![Google Sheets](https://img.shields.io/badge/Google%20Sheets-188038?style=flat-square) ![Unit Economics](https://img.shields.io/badge/Unit%20Economics-397B55?style=flat-square) ![Cohort Analysis](https://img.shields.io/badge/Cohort%20Analysis-596579?style=flat-square) ![ROI / ROMI](https://img.shields.io/badge/ROI%20%2F%20ROMI-246B9A?style=flat-square)
 
-## Визуализация результатов
+**5 878 заказов · 3 637 пользователей · ROI / ROMI / CPO**
 
-### Когортный анализ и Retention
+**[Открыть проект в Google Sheets](https://docs.google.com/spreadsheets/d/1vA6Z16q10IZR3cQDRAC2KjB-PP33RXQ6KpJes1Ec1Bc/edit?usp=sharing)** · [Все проекты](https://github.com/RuslanRoff)
 
-![Retention](./E_com%201.jpg)
+</div>
 
-### Юнит-экономика по когортам
-
-![Cohort Metrics](./E_com%202.jpg)
-
-### ROI и ROMI по каналам и регионам
-
-![ROI and ROMI](./E_com%204.jpg)
-
-### Итоговые показатели юнит-экономики
-
-![Unit Economics](./E_com%205.jpg)
-
+---
 
 ## О проекте
 
@@ -80,8 +73,34 @@
 - Data Analysis
 - Google Sheets
 
+## Визуализация результатов
+
+### Когортный анализ и Retention
+
+![Retention](./E_com%201.jpg)
+
+### Юнит-экономика по когортам
+
+![Cohort Metrics](./E_com%202.jpg)
+
+### ROI и ROMI по каналам и регионам
+
+![ROI and ROMI](./E_com%204.jpg)
+
+### Итоговые показатели юнит-экономики
+
+![Unit Economics](./E_com%205.jpg)
+
+---
+
 ## Автор
 
-Руслан Разудалов — Data Analyst.
+**Руслан Разудалов · Data Analyst**
 
-Telegram: https://t.me/Feriet33
+[GitHub](https://github.com/RuslanRoff) · [Telegram](https://t.me/Feriet33)
+
+### Другие проекты
+
+- [GameDev Product Analytics](https://github.com/RuslanRoff/gamedev-product-analytics)
+- [Power BI Financial Dashboard](https://github.com/RuslanRoff/power-bi-financial-dashboard)
+- [SQL Sales Analytics](https://github.com/RuslanRoff/sql-data-analytics)
